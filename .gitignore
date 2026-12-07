@@ -1,3 +1,8 @@
+# Workspace scratch / OS files
+.scratch/
+.DS_Store
+Thumbs.db
+
 # Logs
 logs
 *.log
